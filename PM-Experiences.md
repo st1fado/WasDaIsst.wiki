@@ -1,4 +1,4 @@
-### ## How did you experience the tripple workload:
+### How did you experience the tripple workload:
 * project management agreements,
 * handling documentation via GitHub,
 * implementing the actual changes for the website
