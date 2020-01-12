@@ -11,6 +11,6 @@ Managing the issues was helpful, because in our Kick-Off Meeting we agreed on ne
 
 ### Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?
 
-Yes and know. Of course Git(Hub) provides lots of benefits for a team. For this project it wouldn´t be necessary of course, but it was definitely good to learn how to use it. As written above, the issues helped us with making clear who has to work on what. The project wiki itself was also useful as everyone had all necessary information available easily. 
+Yes and no. Of course Git(Hub) provides lots of benefits for a team. For this project it wouldn´t be necessary of course, but it was definitely good to learn how to use it. As written above, the issues helped us with making clear who has to work on what. The project wiki itself was also useful as everyone had all necessary information available easily. 
 
 
