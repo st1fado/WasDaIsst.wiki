@@ -32,7 +32,7 @@ If you want to add another feature, please contact @REWE-Marketing@REWE.com, the
 
 We've met on the first Tuesday after the chrismtas-holidays to experiment with github and assign roles to each group-member. We've come up with the following division, considering each group-members strengths:
 
-Page Layout, Navigation Bar, Bootstrap: Lukas
+Page Layout, Navigation Bar, Bootstrap: Lukas `<br>`
 Coordinating changes, Home-page: Felix
 Recipe-search, Recipe-view, Contact & impressum: Michael
 About the project, WIKI: Paul
