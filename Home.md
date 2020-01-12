@@ -26,7 +26,7 @@ Don't be dishearted if your submission gets declined initially, more often than 
 If you want to add another feature, please contact @REWE-Marketing@REWE.com, the initiators (and owners) of this project, to ensure you aren't putting work in something that won't ever find its way in the next version.
 
 
-##Roles within the team & Kanban Table
+## Roles within the team & Kanban Table
 
 ***
 
