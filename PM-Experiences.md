@@ -7,7 +7,7 @@ As the project itself wasn´t too big it was managable. The hardest challenge of
 
 ### When was managing issues and changes a support and when was it a barrier?
 
-Managing the issues was helpful, because in our Kick-Off Meeting we agreed on necessary tasks/issues, created them and already assigned them to people. Therefore everyone new what to work on from the beginning on. Everyone was allowed to add issues and work on them if he felt the need for it. 
+Managing the issues was helpful, because in our Kick-Off Meeting we agreed on necessary tasks/issues, created them and already assigned them to people. Therefore everyone knew what to work on from the beginning on. Everyone was allowed to add issues and work on them if he felt the need for it. 
 
 ### Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?
 
