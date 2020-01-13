@@ -20,7 +20,7 @@ for medium to large companies.
 ## Contribution Guideline
 ***
 
-We are managing this project using a Kanban-Table (which you can find in WasDaIs(s)t -> Projects -> WasDaIs(s)t), so if you want to contribute please pick one of the already listed issues and put it in the "in progress" tab. Create a Branch from the Master and work on it. After finishing your work put your issue in the Review tab,commit your code and create a pull-request, where one of us will review what you have done and decide if it's reasonable to merge it with the project. 
+We are managing this project using a Kanban-Table (which you can find in WasDaIs(s)t -> Projects -> WasDaIs(s)t), so if you want to contribute please pick one of the already listed issues and put it in the "in progress" tab. Create a Branch from the Master and work on it. After finishing your work put your issue in the Review tab,commit your code and create a pull-request, where Felix will review what you have done and decide if it's reasonable to merge it with the project. 
 
 Write meaningful commit-messages so that the reviewer's life is easier and increase the chances your code will find itself in the final version.
 
